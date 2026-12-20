@@ -1,5 +1,6 @@
 # lycolytics 
 - By Lucas Lin
+
 My own website for my (mostly esports) analyses
 
 My Valorant Analyses use data from several sources linked below.
