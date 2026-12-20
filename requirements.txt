@@ -1,0 +1,9 @@
+duckdb
+pandas
+pyfixest
+statsmodels
+scikit-learn
+matplotlib
+plotly
+beautifulsoup4
+requests

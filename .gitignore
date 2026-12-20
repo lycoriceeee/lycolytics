@@ -1,0 +1,16 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Data (Kaggle CSVs are not redistributed; see data/README.md)
+data/raw/*
+!data/raw/.gitkeep
+*.duckdb
+*.duckdb.wal
+
+# Editor / OS
+.vscode/
+.idea/
+.DS_Store

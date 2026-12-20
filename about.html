@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>About · lycolytics by Lucas Lin</title>
+  <meta name="description" content="About lycolytics and Lucas Lin.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,700;12..96,800&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body class="about">
+  <header class="site-header">
+    <a class="home" href="index.html">lycolytics</a>
+    <nav aria-label="Main">
+      <a href="index.html">Analyses</a>
+      <a href="about.html" aria-current="page">About</a>
+    </nav>
+  </header>
+
+  <main>
+    <h1 class="page-title">About</h1>
+
+    <div class="about-body">
+    <div class="prose">
+      <!-- Edit this copy to say whatever you like about yourself. -->
+      <p class="lede">
+        I’m Lucas, a Data Science and Econ student at UW-Madison. <br> lycolytics is where I put the analyses I do on mostly esports related questions. 
+      </p>
+
+      <p>
+        There’s no single topic here. If something can be counted, compared or
+        charted, it’s fair game.
+      </p>
+
+      <h2>How each analysis works</h2>
+      <ol class="method">
+        <li>Start with a question I actually want answered.</li>
+        <li>Find the data, and say where it came from.</li>
+        <li>Show the work: the method, the charts and the dead ends.</li>
+        <li>Say what I found, <mark>including when the answer is “not much.”</mark></li>
+      </ol>
+
+      <h2>Get in touch</h2>
+      <p>
+        Have a question you’d like analysed, or think I got something wrong?
+        <!-- Replace with your email or social links. -->
+        <br> Contact me at -> 
+      </p>
+    </div>
+
+    <!-- Animated chart. To use your own GIF instead, replace the <svg>…</svg>
+         below with: <img src="your-file.gif" alt="Describe the GIF"> -->
+    <figure class="about-anim">
+      <svg viewBox="0 0 320 310" xmlns="http://www.w3.org/2000/svg" role="img"
+           aria-label="Animated line chart of one team's win probability swinging up and down over a match">
+        <text class="anim-label" x="4" y="18">100%</text>
+        <text class="anim-label" x="4" y="159">50%</text>
+        <text class="anim-label" x="4" y="298">0%</text>
+        <line class="anim-mid" x1="44" y1="155" x2="316" y2="155" />
+        <path class="anim-axis" d="M44 10 V294 H316" />
+        <path class="anim-line" pathLength="1"
+              d="M44 155 L62 144 L80 162 L98 133 L116 124 L134 152 L152 188 L170 208 L188 174 L206 141 L224 110 L242 127 L260 88 L278 71 L296 43 L314 27" />
+        <circle class="anim-end" cx="314" cy="27" r="6" />
+      </svg>
+      <figcaption>Illustration: one team’s win probability over a match.</figcaption>
+    </figure>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <p>© 2026 Lucas Lin</p>
+  </footer>
+</body>
+</html>

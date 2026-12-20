@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>lycolytics by Lucas Lin</title>
+  <meta name="description" content="lycolytics: analyses of random things by Lucas Lin.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,700;12..96,800&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="home" href="index.html">lycolytics</a>
+    <nav aria-label="Main">
+      <a href="index.html" aria-current="page">Analyses</a>
+      <a href="about.html">About</a>
+    </nav>
+  </header>
+
+  <main>
+    <h1 class="visually-hidden">lycolytics by Lucas Lin</h1>
+
+    <!-- Hero: the name set as a scatter plot, with a highlighter line of best fit drawn through it -->
+    <figure class="plot" aria-hidden="true">
+      <svg viewBox="0 0 1000 520" xmlns="http://www.w3.org/2000/svg">
+        <line class="fit" x1="60" y1="450" x2="960" y2="120" />
+
+        <g>
+          <circle class="dot" cx="80" cy="455" r="5" />
+          <circle class="dot" cx="120" cy="405" r="5" />
+          <circle class="dot" cx="165" cy="432" r="5" />
+          <circle class="dot" cx="210" cy="370" r="5" />
+          <circle class="dot" cx="260" cy="398" r="5" />
+          <circle class="dot" cx="300" cy="340" r="5" />
+          <circle class="dot" cx="350" cy="372" r="5" />
+          <circle class="dot" cx="400" cy="300" r="5" />
+          <circle class="dot" cx="445" cy="336" r="5" />
+          <circle class="dot" cx="500" cy="262" r="5" />
+          <circle class="dot" cx="545" cy="300" r="5" />
+          <circle class="dot" cx="600" cy="232" r="5" />
+          <circle class="dot" cx="650" cy="268" r="5" />
+          <circle class="dot" cx="700" cy="238" r="5" />
+          <circle class="dot" cx="860" cy="185" r="5" />
+          <circle class="dot" cx="910" cy="112" r="5" />
+          <circle class="dot" cx="950" cy="150" r="5" />
+          <circle class="dot" cx="820" cy="400" r="5" />
+        </g>
+
+        <circle class="note-line" cx="820" cy="400" r="17" />
+        <text class="note" x="820" y="448" text-anchor="middle">the interesting one</text>
+
+        <text class="wordmark" x="52" y="170">lycolytics</text>
+        <text class="byline" x="60" y="222">by Lucas Lin</text>
+
+        <path class="axis" d="M30 20 V490 H990" />
+        <text class="axis-label" x="990" y="514" text-anchor="end">how random the question</text>
+        <text class="axis-label" transform="translate(16 490) rotate(-90)">how far I went</text>
+      </svg>
+    </figure>
+
+    <p class="intro">
+      Analyses of random things I got curious about and couldn’t let go of.
+      Each one starts with a question, shows the data and the method, and says
+      plainly what I found.
+    </p>
+
+    <section class="index" aria-labelledby="analyses-heading">
+      <h2 id="analyses-heading">Analyses</h2>
+      <!-- Add analyses here as they're published. -->
+      <p class="empty">Nothing published yet. The first analysis is in progress.</p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>© 2026 Lucas Lin</p>
+  </footer>
+</body>
+</html>
