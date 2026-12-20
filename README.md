@@ -1,5 +1,5 @@
 # lycolytics 
-- By Lucas Lin
+By Lucas Lin
 
 My own website for my (mostly esports) analyses
 
